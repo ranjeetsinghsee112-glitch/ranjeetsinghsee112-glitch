@@ -1,13 +1,10 @@
-<h1 align="center">Ranjeet Kumar Singh</h1>
-<h3 align="center">Azure DevOps & Cloud Infrastructure Engineer</h3>
-<p align="center"><strong>Platform Engineering · Infrastructure as Code · Kubernetes · GitOps · DevSecOps</strong></p><p align="center">
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07172F,50:0078D4,100:673AB7&height=220&section=header&text=Ranjeet%20Kumar%20Singh&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Azure%20DevOps%20%26%20Cloud%20Infrastructure%20Engineer&descSize=18&descAlignY=60" alt="Ranjeet Kumar Singh — Azure DevOps and Cloud Infrastructure Engineer" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=2196F3&center=true&vCenter=true&width=650&lines=Cloud+Infrastructure+%7C+Platform+Engineering;Terraform+%7C+Kubernetes+%7C+GitOps;CI%2FCD+%7C+DevSecOps+%7C+Automation" alt="Engineering specializations" /></div><p align="center">
   <a href="https://www.linkedin.com/in/ranjeet-singh-42508b158/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/ranjeet-112?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-</p>
-<p align="center">
+</p><p align="center">
   <img src="https://komarev.com/ghpvc/?username=ranjeet-112&label=Profile%20Views&color=0078d4&style=flat" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/ranjeet-112?label=Followers&style=flat" alt="GitHub followers"/>
-</p>👨‍💻 Professional Overview
+</p>Professional Overview
 Azure DevOps & Cloud Infrastructure Engineer with 10+ years of IT experience, including 6.5 years in Azure Cloud, DevOps and Platform Engineering, as described in my professional resume. My focus is on building secure, scalable and repeatable cloud environments, automating software delivery and supporting reliable production operations.
 - Cloud engineering: Azure infrastructure, hub-and-spoke networking, identity, governance and cost optimization; additional AWS integrations.
 - Infrastructure automation: Terraform, Bicep, ARM Templates, Ansible and reusable multi-environment configurations.
@@ -15,9 +12,31 @@ Azure DevOps & Cloud Infrastructure Engineer with 10+ years of IT experience, in
 - Secure delivery: DevSecOps controls, workload identity federation, vulnerability scanning and policy enforcement.
 - Operational reliability: Observability, production troubleshooting, RCA, incident management and disaster recovery.
 - Continuous learning: MLOps, AIOps, Agentic AI and LLM-assisted engineering.
-🧭 Portfolio Navigation
-Technical Expertise · Engineering Projects · Professional Experience · Certifications · AI & MLOps
-🛠️ Core DevOps & Cloud Skills
+Engineering Impact
+<table>
+<tr>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/10%2B-0078D4?style=for-the-badge" alt="10+"/><br/><b>Years in IT</b></td>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/6.5-326CE5?style=for-the-badge" alt="6.5"/><br/><b>Years in Azure / DevOps</b></td>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/15%2B-8957E5?style=for-the-badge" alt="15+"/><br/><b>Multi-stage pipelines</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/35%25-238636?style=for-the-badge" alt="35%"/><br/><b>Faster deployment cycles</b></td>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/20%25-D97706?style=for-the-badge" alt="20%"/><br/><b>Cost reduction</b></td>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/99.9%25-0078D4?style=for-the-badge" alt="99.9%"/><br/><b>Supported uptime SLA</b></td>
+</tr>
+</table>Selected outcomes reported in my resume:
+Delivery area	Reported outcome
+CI/CD automation	15+ multi-stage pipelines
+Application delivery	8+ containerized microservices on AKS
+Deployment efficiency	35% faster deployment cycles; 50% less manual release effort
+Cloud cost optimization	20% infrastructure cost reduction
+Infrastructure standardization	30% improvement in deployment consistency
+Production reliability	Supported 99.9% uptime SLA
+
+
+Portfolio Navigation
+<div align="center">Technical Expertise · Engineering Projects · Professional Experience · Certifications · AI & MLOps
+</div>Technology Stack
 <table>
 <tr>
 <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="50" height="50" alt="Azure"/><br/><b>Azure</b></td>
@@ -50,7 +69,7 @@ Technical Expertise · Engineering Projects · Professional Experience · Certif
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
   <img src="https://img.shields.io/badge/Azure%20CLI-0078D4?style=for-the-badge" alt="Azure CLI" />
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
-</p>🧩 Technical Expertise
+</p>Technical Expertise
 Engineering domain	Technologies & practices
 Azure Cloud	VMs, VMSS, App Service, Functions, Azure SQL, Storage, ACR, AKS, Bastion, Recovery Services Vault
 Cloud Networking	VNets, Subnets, NSGs, UDRs, VNet Peering, Private Endpoints, Private DNS, Front Door, Application Gateway, WAF, Load Balancer
@@ -66,7 +85,7 @@ Automation & Linux	PowerShell, Azure CLI, Python, Bash, RHEL, shell scripting, c
 Platform Engineering	Reusable infrastructure modules, standardized pipeline templates, self-service automation, multi-environment delivery
 
 
-🚀 Engineering Projects
+Engineering Projects
 The following are representative engineering designs based on my professional focus, not claims that every component is published as a public repository.
 01 — Azure Cloud-Native Application Delivery
 Terraform · AKS · ACR · Azure DevOps · Helm · Argo CD · AGIC
@@ -86,6 +105,12 @@ flowchart TD
     Gateway[Application Gateway] --> AKS
     KV[Key Vault and managed identity] -.-> AKS
     AKS --> Obs[Azure Monitor / Prometheus / Grafana]
+    classDef cloud fill:#075985,stroke:#38BDF8,color:#FFFFFF
+    classDef automation fill:#5B21B6,stroke:#A78BFA,color:#FFFFFF
+    classDef security fill:#166534,stroke:#4ADE80,color:#FFFFFF
+    class ACR,AKS,Gateway,Obs cloud
+    class Dev,Git,CI,Test,Config,Argo,IaC automation
+    class Scan,KV security
 ```
 - Reusable infrastructure modules and remote state; standardized environments.
 - Container image build and security validation before release.
@@ -107,6 +132,10 @@ flowchart LR
     DNS[Private DNS Zone] -.-> Prod
     Policy[Azure Policy and RBAC] -.-> Hub
     Policy -.-> Prod
+    classDef cloud fill:#075985,stroke:#38BDF8,color:#FFFFFF
+    classDef security fill:#166534,stroke:#4ADE80,color:#FFFFFF
+    class OnPrem,VPN,Dev,Prod,PaaS cloud
+    class Bastion,PE,DNS,Policy security
 ```
 - Segmented networks with controlled routing and access.
 - Private connectivity for supported PaaS services.
@@ -118,8 +147,8 @@ Pull request → Validate → Build & test → SAST / SCA / IaC scan → SBOM & 
 - Reusable templates, service connections and environment approval gates.
 - OIDC-based authentication where supported; Key Vault for necessary secrets.
 - Artifact management, release verification and rollback planning.
-Browse public repositories →
-💼 Professional Experience
+  Browse public repositories
+Professional Experience
 NCC Limited — DevOps Engineer
 March 2023 – July 2026
 - Automated Azure infrastructure with Terraform, Bicep, ARM Templates and reusable modules.
@@ -139,22 +168,7 @@ February 2016 – December 2019
 - Configured VLANs, routing, switching and network security.
 - Troubleshot TCP/IP, DNS, DHCP and VPN connectivity.
 - Supported network monitoring, incident resolution and documentation.
-📊 Key Achievements & Impact
-Selected outcomes reported in my resume:
-Delivery area	Reported outcome
-CI/CD automation	15+ multi-stage pipelines
-Application delivery	8+ containerized microservices on AKS
-Deployment efficiency	35% faster deployment cycles; 50% less manual release effort
-Cloud cost optimization	20% infrastructure cost reduction
-Infrastructure standardization	30% improvement in deployment consistency
-Production reliability	Supported 99.9% uptime SLA
-
-
-🎓 Certifications
-
-
-
-
+Certifications
 Certification	Organization
 AZ-104 — Azure Administrator Associate	Microsoft
 AZ-900 — Azure Fundamentals	Microsoft
@@ -162,22 +176,22 @@ AI-103 — Azure AI Apps and Agents Developer Associate	Microsoft
 RHCSA — Red Hat Certified System Administrator	Red Hat
 
 
-🎓 Education
+Education
 - Bachelor of Commerce — Vinoba Bhave University, 2014
 - Hardware & Networking — Jetking Institute, 2015
-🤖 AI & MLOps
+AI & MLOps
 Additional knowledge and ongoing exploration
 - Azure Machine Learning, MLflow, ML pipelines and model monitoring.
 - Docker-based ML model packaging, Kubernetes deployment and GitOps-based model releases.
 - Agentic AI, LLM application deployment and AIOps concepts.
 - GitHub Copilot, Claude and ChatGPT for engineering assistance, troubleshooting and documentation.
-📈 GitHub Contribution Activity
+GitHub Contribution Activity
 <p align="center">
   <a href="https://github.com/ranjeet-112#js-contribution-activity">
     <img src="https://ghchart.rshah.org/0078D4/ranjeet-112" width="100%" alt="GitHub contribution calendar" />
   </a>
 </p><p align="center">
   <a href="https://github.com/ranjeet-112#js-contribution-activity">View live contribution activity on GitHub</a>
-</p>🤝 Connect
+</p>Connect
 LinkedIn · GitHub · Repositories
-<p align="center"><strong>Automate · Secure · Deploy · Observe · Improve</strong></p>
+<p align="center"><strong>Automate · Secure · Deploy · Observe · Improve</strong></p><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:673AB7,50:0078D4,100:07172F&height=110&section=footer" alt="Portfolio footer" />
